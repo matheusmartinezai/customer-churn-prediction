@@ -28,9 +28,9 @@ Outputs include metrics JSON, four PNG charts, contract rates CSV and fitted pip
 Random holdout is not temporal validation. Feature availability at a real prediction date is unverified. No causal retention uplift, fairness assessment, calibration or deployment readiness is claimed. Threshold 0.5 is illustrative, not optimized for business costs.
 
 ## Results
-[![CI](https://github.com/matheus-martinez-oliveira/customer-churn-prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/matheus-martinez-oliveira/customer-churn-prediction/actions/workflows/ci.yml)
+[![CI](https://github.com/matheusmartinezai/customer-churn-prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/matheusmartinezai/customer-churn-prediction/actions/workflows/ci.yml)
 
-[Verified run](https://github.com/matheus-martinez-oliveira/customer-churn-prediction/actions/runs/49047904806): all three tests passed, 7,043 rows processed (1,869 churn), 5,634 training and 1,409 test rows.
+[Verified run](https://github.com/matheusmartinezai/customer-churn-prediction/actions/runs/49047904806): all three tests passed, 7,043 rows processed (1,869 churn), 5,634 training and 1,409 test rows.
 
 | Model | Training CV ROC-AUC |
 |---|---:|
@@ -67,4 +67,4 @@ Static SVGs derived from verified log values:
 
 ![contract-churn](docs/charts/contract-churn.svg)
 
-[Original seven output files](https://github.com/matheus-martinez-oliveira/customer-churn-prediction/actions/runs/49047904806/artifacts/16648032246) include ROC and precision-recall PNGs, confusion matrix and contract PNGs, metrics JSON, contract CSV and fitted model. Sign-in and retention apply. PNG existence was checked by CI, not visually inspected. The reproducibility environment pins Python 3.12.16 in CI and all 19 installed Python packages from [verified run #6](https://github.com/matheus-martinez-oliveira/customer-churn-prediction/actions/runs/49048600344). The IBM CSV is pinned to [commit d5371f5](https://github.com/IBM/telco-customer-churn-on-icp4d/tree/d5371f5d83a446ad5673cbcca3b814b926491f8a). The lock targets Linux/Python 3.12; platform-specific wheels and numerical differences may vary. Package hashes and runner image are not pinned. The original metrics above remain attributed to run #1.
+[Original seven output files](https://github.com/matheusmartinezai/customer-churn-prediction/actions/runs/49047904806/artifacts/16648032246) include ROC and precision-recall PNGs, confusion matrix and contract PNGs, metrics JSON, contract CSV and fitted model. Sign-in and retention apply. PNG existence was checked by CI, not visually inspected. The reproducibility environment pins Python 3.12.16 in CI and all 19 installed Python packages from [verified run #6](https://github.com/matheusmartinezai/customer-churn-prediction/actions/runs/49048600344). The IBM CSV is pinned to [commit d5371f5](https://github.com/IBM/telco-customer-churn-on-icp4d/tree/d5371f5d83a446ad5673cbcca3b814b926491f8a). The lock targets Linux/Python 3.12; platform-specific wheels and numerical differences may vary. Package hashes and runner image are not pinned. The original metrics above remain attributed to run #1.
